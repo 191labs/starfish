@@ -1,8 +1,7 @@
 STARFISH - installable phone app
 One thing. Five minutes. Better life.
 
-This folder is the whole app. It is a "progressive web app": you put the folder on any
-web host once, open the address on your phone, and install it like a normal app. After
+This folder is the whole app. It is a "progressive web app": open the address on your phone, and install it like a normal app. After
 that it runs offline from your home screen. Your progress is stored on the phone.
 
 1) Download it
